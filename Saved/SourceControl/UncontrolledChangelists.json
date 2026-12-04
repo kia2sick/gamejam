@@ -1,0 +1,21 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/yoanr/Documents/Unreal Projects/MyProject/Content/FirstPerson/Blueprints/BP_Cat_Object.uasset",
+				"C:/Users/yoanr/Documents/Unreal Projects/MyProject/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/Q6/WT03BLMY8NPS23W7L0X7Y2.uasset",
+				"C:/Users/yoanr/Documents/Unreal Projects/MyProject/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/X7/MZYTMWY0JL95IUK4ZF21AU.uasset",
+				"C:/Users/yoanr/Documents/Unreal Projects/MyProject/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/EG/CIZR6W2NYH4Y5P8G67XOU0.uasset",
+				"C:/Users/yoanr/Documents/Unreal Projects/MyProject/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/8/6R/WM84CVWQAC03IQ6BM7F9AL.uasset",
+				"C:/Users/yoanr/Documents/Unreal Projects/MyProject/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/8/H3/AUJ5NMQ07UGAVOHCBOE3NT.uasset",
+				"C:/Users/yoanr/Documents/Unreal Projects/MyProject/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/ZR/64NTEZ8FAIDY8FQ1R0166W.uasset",
+				"C:/Users/yoanr/Documents/Unreal Projects/MyProject/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/7/AL/AIGNBBJTJ8EAJ29849OVCZ.uasset",
+				"C:/Users/yoanr/Documents/Unreal Projects/MyProject/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/VN/37N6T4SXEMLZA2HDJUFLUV.uasset",
+				"C:/Users/yoanr/Documents/Unreal Projects/MyProject/Content/FirstPerson/Blueprints/BP_FirstPersonCharacter.uasset"
+			]
+		}
+	]
+}
