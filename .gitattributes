@@ -1,4 +1,0 @@
-Main[[:space:]]Game/**/*.exe filter=lfs diff=lfs merge=lfs -text
-Main[[:space:]]Game/**/*.ucas filter=lfs diff=lfs merge=lfs -text
-Main[[:space:]]Game/**/*.pak filter=lfs diff=lfs merge=lfs -text
-Main[[:space:]]Game/**/*.utoc filter=lfs diff=lfs merge=lfs -text

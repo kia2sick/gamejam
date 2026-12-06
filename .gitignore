@@ -4,6 +4,5 @@ Saved/
 DerivedDataCache/
 .vs/
 *.sln
-
-# keep the packaged game build
-!/Main Game/**/Binaries/
+/Main Game/
+/Build/Windows/FileOpenOrder/

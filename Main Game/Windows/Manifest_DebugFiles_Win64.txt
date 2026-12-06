@@ -1,3 +1,0 @@
-MyProject/Binaries/Win64/MyProject-Win64-Shipping.pdb	2026-12-06T05:39:00.812Z
-Engine/Content/SlateDebug/Fonts/LastResort.tps	2026-12-01T03:19:21.843Z
-Engine/Content/SlateDebug/Fonts/LastResort.ttf	2026-12-01T03:19:21.845Z
