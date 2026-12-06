@@ -4,3 +4,6 @@ Saved/
 DerivedDataCache/
 .vs/
 *.sln
+
+# keep the packaged game build
+!/Main Game/**/Binaries/
